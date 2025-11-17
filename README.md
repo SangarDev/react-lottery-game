@@ -5,7 +5,8 @@ Every time you click **"Buy New Ticket"**, the app generates a new random ticket
 If the sum of the ticket numbers matches the winning condition, you win!
 
 This project was created to practice **React props**, **state**, **component structure**, and **basic game logic**.
-
+# Live Demo
+click on=> https://sangardev.github.io/react-lottery-game/
 ---
 
 ##  Features
