@@ -1,0 +1,18 @@
+.Ticket {
+  border: 2px solid #8b5cf6;
+  border-radius: 15px;
+  padding: 20px;
+  background: #faf8ff;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin: 20px auto;
+  width: fit-content;
+}
+
+.Ticket p {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #6b21a8;
+  font-weight: 600;
+}

@@ -1,0 +1,44 @@
+.LotteryCard {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  width: 360px;
+  margin: 50px auto;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: transform 0.2s;
+}
+
+.LotteryCard:hover {
+  transform: translateY(-5px);
+}
+
+.LotteryCard h1 {
+  margin-bottom: 20px;
+  color: #5a2d82;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+button {
+  background: #6a4fc7;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5939b2;
+}
+
+.winMessage {
+  margin-top: 20px;
+  color: #16a34a;
+  font-size: 18px;
+  font-weight: 600;
+}
